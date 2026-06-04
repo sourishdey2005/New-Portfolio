@@ -1,0 +1,6 @@
+{
+  "name": "Sourish Dey Portfolio",
+  "description": "Interactive quantitative finance and data science portfolio containing technical analytics, machine learning research, and automated analysis playgrounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
